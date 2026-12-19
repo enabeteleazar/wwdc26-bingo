@@ -133,3 +133,4 @@ models/
 
 # --- Local development ---
 .deployment
+dist/
